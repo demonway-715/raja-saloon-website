@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Raja saloon</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span>Raja saloon</span></a>
+      <button class="mobile-toggle" id="mobileToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="booking.html">Book Now</a>
+        <a href="queue.html">Live Queue</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin-login.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Haircut Gallery</h1>
+      <p>Browse haircut styles and search your favorite look.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Our Haircut Styles</h2>
+        <p>Search haircut styles like fade, beard, crop, buzz, undercut and more.</p>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="gallery-search-box">
+        <input
+          type="text"
+          id="gallerySearch"
+          placeholder="Search haircut style... (example: fade, beard, buzz)"
+        />
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid-simple" id="galleryGrid">
+
+        <div class="gallery-item-simple gallery-card" data-title="Low Fade" data-name="low fade fade haircut">
+          <img src="assets/images/low-fade.png" alt="Low Fade">
+          <div class="gallery-caption">Low Fade</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Mid Fade" data-name="mid fade fade haircut">
+          <img src="assets/images/mid-fade.png" alt="Mid Fade">
+          <div class="gallery-caption">Mid Fade</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="High Fade" data-name="high fade fade haircut">
+          <img src="assets/images/high-fade.png" alt="High Fade">
+          <div class="gallery-caption">High Fade</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Skin Fade" data-name="skin fade fade haircut">
+          <img src="assets/images/skin-fade.png" alt="Skin Fade">
+          <div class="gallery-caption">Skin Fade</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Taper Fade" data-name="taper fade fade haircut">
+          <img src="assets/images/taper-fade.png" alt="Taper Fade">
+          <div class="gallery-caption">Taper Fade</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Classic Undercut" data-name="classic undercut haircut">
+          <img src="assets/images/undercut.png" alt="Classic Undercut">
+          <div class="gallery-caption">Classic Undercut</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Slick Back Undercut" data-name="slick back undercut haircut">
+          <img src="assets/images/undercut2.png" alt="Slick Back Undercut">
+          <div class="gallery-caption">Slick Back Undercut</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Textured Undercut" data-name="textured undercut haircut">
+          <img src="assets/images/undercut3.png" alt="Textured Undercut">
+          <div class="gallery-caption">Textured Undercut</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Crew Cut" data-name="crew cut haircut">
+          <img src="assets/images/crewcut.png" alt="Crew Cut">
+          <div class="gallery-caption">Crew Cut</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Buzz Cut" data-name="buzz cut haircut">
+          <img src="assets/images/buzzcut.png" alt="Buzz Cut">
+          <div class="gallery-caption">Buzz Cut</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="French Crop" data-name="french crop haircut">
+          <img src="assets/images/frenchcut.png" alt="French Crop">
+          <div class="gallery-caption">French Crop</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Pompadour" data-name="pompadour hairstyle haircut">
+          <img src="assets/images/pompadour.png" alt="Pompadour">
+          <div class="gallery-caption">Pompadour</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Side Part" data-name="side part haircut">
+          <img src="assets/images/sidepart.png" alt="Side Part">
+          <div class="gallery-caption">Side Part</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Mullet" data-name="short beard style beard mullet haircut">
+          <img src="assets/images/mullet.png" alt="Mullet">
+          <div class="gallery-caption">Mullet</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Quiff Cut" data-name="full beard style beard quiff haircut">
+          <img src="assets/images/quiff.png" alt="Quiff Cut">
+          <div class="gallery-caption">Quiff cut</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Fade Beard" data-name="fade beard style beard">
+          <img src="assets/images/fade-beard.png" alt="Fade Beard">
+          <div class="gallery-caption">Fade Beard</div>
+        </div>
+
+        <div class="gallery-item-simple gallery-card" data-title="Attack Cut" data-name="attack style beard haircut">
+          <img src="assets/images/attack.png" alt="Attack Cut">
+          <div class="gallery-caption">Attack cut</div>
+        </div>
+
+      </div>
+
+      <!-- Empty Search Message -->
+      <p id="noGalleryResults" class="no-gallery-result" style="display: none;">
+        No haircut styles found. Try searching: fade, beard, buzz, crop, undercut...
+      </p>
+    </div>
+  </section>
+
+  <!-- Image Preview Modal -->
+  <div class="image-modal" id="imageModal">
+    <div class="image-modal-content">
+      <button class="image-modal-close" id="closeModal">&times;</button>
+      <img id="modalImage" src="" alt="Preview" />
+      <h3 id="modalTitle">Haircut Preview</h3>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p>© <span class="current-year"></span> Raja saloon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

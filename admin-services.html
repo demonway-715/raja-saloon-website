@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Services | Raja saloon Here</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"> <span>Raja saloon</span></a>
+      <button class="mobile-toggle" id="mobileToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="admin-dashboard.html" data-nav="admin-dashboard.html">Dashboard</a>
+        <a href="admin-bookings.html" data-nav="admin-bookings.html">Bookings</a>
+        <a href="admin-services.html" data-nav="admin-services.html">Services</a>
+        <a href="admin-queue.html" data-nav="admin-queue.html">Queue</a>
+        <a href="admin-login.html" id="logoutBtn">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <h2>Admin Panel</h2>
+      <div class="admin-menu">
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-bookings.html">Manage Bookings</a>
+        <a href="admin-services.html" class="active">Manage Services</a>
+        <a href="admin-queue.html">Queue Control</a>
+      </div>
+    </aside>
+
+    <section class="admin-content">
+      <h1 class="section-title">Manage Services</h1>
+      <p class="section-subtitle">Add or remove services shown in the booking system.</p>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <h3 style="margin-bottom: 16px;">Add Service</h3>
+
+          <form id="serviceForm">
+            <div class="form-group">
+              <label class="form-label" for="serviceName">Service Name</label>
+              <input type="text" id="serviceName" class="form-control" placeholder="Add service name here" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="servicePrice">Price</label>
+              <input type="number" id="servicePrice" class="form-control" placeholder="Add price here" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="serviceDuration">Duration (Minutes)</label>
+              <input type="number" id="serviceDuration" class="form-control" placeholder="Add duration here" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Service</button>
+            <div id="serviceMessage" class="message-box"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom: 16px;">Current Services</h3>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Service</th>
+                  <th>Price</th>
+                  <th>Duration</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="servicesTableBody">
+                <tr>
+                  <td colspan="4">
+                    <div class="empty-state">Service data will appear here after Firebase setup.</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/admin-services.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Bookings | Raja saloon</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"> <span>Raja saloon</span></a>
+      <button class="mobile-toggle" id="mobileToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="admin-dashboard.html" data-nav="admin-dashboard.html">Dashboard</a>
+        <a href="admin-bookings.html" data-nav="admin-bookings.html">Bookings</a>
+        <a href="admin-services.html" data-nav="admin-services.html">Services</a>
+        <a href="admin-queue.html" data-nav="admin-queue.html">Queue</a>
+        <a href="admin-login.html" id="logoutBtn">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <h2>Admin Panel</h2>
+      <div class="admin-menu">
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-bookings.html" class="active">Manage Bookings</a>
+        <a href="admin-services.html">Manage Services</a>
+        <a href="admin-queue.html">Queue Control</a>
+      </div>
+    </aside>
+
+    <section class="admin-content">
+      <h1 class="section-title">Manage Bookings</h1>
+      <p class="section-subtitle">Approve, reject, assign token numbers, and set time slots.</p>
+
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Phone</th>
+                <th>Service</th>
+                <th>Preferred Date</th>
+                <th>Preferred Time</th>
+                <th>Status</th>
+                <th>Token</th>
+                <th>Assigned Time</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminBookingsTable">
+              <tr>
+                <td colspan="9">
+                  <div class="empty-state">Booking data will appear here after Firebase setup.</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/admin-bookings.js"></script>
+</body>
+</html>
